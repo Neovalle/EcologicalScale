@@ -157,9 +157,9 @@
                     <span class="serif text-xl font-bold text-gray-800">The Ecological Scale</span>
                 </div>
                 <div class="hidden sm:flex space-x-6 lg:space-x-8 items-center">
+                    <span onclick="navigateTo('calculator-section')" class="nav-link text-gray-600 text-sm font-medium text-emerald-700 font-bold">Calculator</span>
                     <span onclick="navigateTo('ai-section')" class="nav-link text-gray-600 text-sm font-medium">AI Impact</span>
                     <span onclick="navigateTo('social-section')" class="nav-link text-gray-600 text-sm font-medium">Digital</span>
-                    <span onclick="navigateTo('calculator-section')" class="nav-link text-gray-600 text-sm font-medium text-emerald-700 font-bold">Calculator</span>
                     <span onclick="navigateTo('methodology-section')" class="nav-link text-gray-500 text-sm font-medium border border-gray-300 rounded px-2 py-1 hover:bg-gray-100 hover:border-gray-400">Methodology & Data</span>
                     
                     <!-- NEW CITE BUTTON (DESKTOP) -->
@@ -178,9 +178,9 @@
             <!-- Mobile Menu -->
             <div id="mobile-menu" class="hidden sm:hidden pb-4 bg-white border-b shadow-lg absolute w-full left-0 px-4">
                 <div class="flex flex-col space-y-3 py-4">
+                    <span onclick="navigateTo('calculator-section')" class="block px-2 py-1 text-base font-medium text-emerald-700 font-bold">Calculator</span>
                     <span onclick="navigateTo('ai-section')" class="block px-2 py-1 text-base font-medium text-gray-700">AI Impact</span>
                     <span onclick="navigateTo('social-section')" class="block px-2 py-1 text-base font-medium text-gray-700">Digital</span>
-                    <span onclick="navigateTo('calculator-section')" class="block px-2 py-1 text-base font-medium text-emerald-700 font-bold">Calculator</span>
                     <span onclick="navigateTo('methodology-section')" class="block px-2 py-1 text-base font-medium text-gray-500">Methodology</span>
                     <!-- NEW CITE BUTTON (MOBILE) -->
                     <button onclick="openCitation()" class="w-full mt-2 px-3 py-2 bg-slate-800 text-white text-sm font-bold rounded">Cite Report</button>
@@ -193,74 +193,14 @@
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
 
         <!-- Header / Intro -->
-        <div id="intro-section" class="text-center mb-16">
-            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Contextualising AI Consumption</h1>
+        <div id="intro-section" class="text-center mb-8">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-3">Contextualising AI Consumption</h1>
             <p class="max-w-3xl mx-auto text-lg text-gray-600 leading-relaxed">
                 A comparative analysis of the environmental footprint of Artificial Intelligence against other less visible costs, such as social media or the tangible impacts of leisure activities.
             </p>
         </div>
 
-        <!-- Section 1: AI (The Baseline) -->
-        <section id="ai-section" class="mb-20 scroll-mt-20">
-            <div class="section-card p-8 border-l-4 border-slate-600">
-                <div class="flex flex-col md:flex-row gap-8">
-                    <div class="md:w-1/2">
-                        <h2 class="text-2xl font-bold text-gray-800 mb-4">The AI Baseline: Training vs. Leisure</h2>
-                        <p class="text-gray-600 mb-4 leading-relaxed">
-                            To understand AI's impact, we must look at the massive singular event of <strong>Training</strong>, which can take months of continuous energy consumption. Training GPT-3 generated approximately <strong>552 tonnes of CO₂e</strong> (Patterson et al., 2021).
-                        </p>
-                        <p class="text-gray-600 mb-4 leading-relaxed">
-                            To evaluate fairness, we compare this against sustained leisure activities. A footprint analysis for an "average" US golf course estimates approximately <strong>796.6 tCO₂e per year</strong>; therefore, maintaining it for <strong>6 months</strong> equals <strong>~398 tCO₂e</strong> (CleanFi, 2021).
-                        </p>
-                        <p class="text-gray-600 mb-4 leading-relaxed">
-                            The "PL Football Weekend" reference is calculated from an aggregated estimate of <strong>80,651 tCO₂e</strong> for the 2018/19 Premier League season (fan travel, club travel/accommodation, and stadium energy), implying ~212 tCO₂e per match and ~2,120 tCO₂e for a typical 10-match matchday (Murray, 2021).
-                        </p>
-                    </div>
-                    <div class="md:w-1/2 flex flex-col justify-center">
-                        <div class="chart-container">
-                            <canvas id="aiChart"></canvas>
-                        </div>
-                        <p class="text-center text-xs text-gray-400 mt-2">Figure 1: Comparative Emissions (tCO₂e). Sources: CleanFi (2021); Murray (2021); Patterson et al. (2021).</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Section 2: Social Media -->
-        <section id="social-section" class="mb-20 scroll-mt-20">
-            <div class="section-card p-8 border-l-4 border-blue-400">
-                <div class="flex flex-col md:flex-row-reverse gap-8">
-                    <div class="md:w-1/2">
-                        <h2 class="text-2xl font-bold text-gray-800 mb-4">The Digital Aggregate</h2>
-                        <p class="text-gray-600 mb-4 leading-relaxed">
-                            Here we compare <strong>1 hour</strong> of continuous active use. AI queries are energy-intensive per unit, but social media's video bandwidth creates a massive aggregate footprint.
-                        </p>
-                        <ul class="space-y-3 mb-4 text-gray-600">
-                            <li class="flex items-start">
-                                <span class="mr-2 text-blue-500 font-bold">•</span>
-                                <span><strong>AI Interaction (1 Hour):</strong> ~30 queries totals ~90g CO₂e (≈3 gCO₂e/query; high estimate) (Ritchie, 2025).</span>
-                            </li>
-                            <li class="flex items-start">
-                                <span class="mr-2 text-blue-500 font-bold">•</span>
-                                <span><strong>TikTok (1 Hour):</strong> ~158g CO₂e (≈2.63 gCO₂e/min) (Compare the Market, n.d.; The Independent, 2024).</span>
-                            </li>
-                            <li class="flex items-start">
-                                <span class="mr-2 text-blue-500 font-bold">•</span>
-                                <span><strong>Netflix (1 Hour):</strong> ~56g CO₂e per hour of streaming (European average cited by Carbon Trust) (Carbon Brief, 2020; The Guardian, 2021).</span>
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="md:w-1/2 flex flex-col justify-center">
-                        <div class="chart-container">
-                            <canvas id="socialChart"></canvas>
-                        </div>
-                        <p class="text-center text-xs text-gray-400 mt-2">Figure 2: Approximate CO₂e impact of 1 hour activity (gCO₂e). Values sensitive to device, resolution, network, and electricity mix (IEA, 2020). TikTok estimated from 2.63 gCO₂e/min. Netflix approximated at 55–56 gCO₂e/h. AI assumes 3 gCO₂e/query (high end) and 30 queries/h.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Section 3: ADVANCED Interactive Calculator -->
+        <!-- Section 1: ADVANCED Interactive Calculator -->
         <section id="calculator-section" class="mb-20 scroll-mt-20">
             <div class="bg-slate-800 text-white rounded-lg shadow-xl overflow-hidden">
                 
@@ -312,7 +252,7 @@
                                 <h3 class="text-orange-300 font-bold mb-4 flex items-center"><span class="text-xl mr-2">🏠</span> Home & Lifestyle (Daily)</h3>
                                 <div class="space-y-5">
                                     <div>
-                                        <div class="flex justify-between text-sm mb-1"><label>Meat-based Meals</label><span class="font-mono text-orange-200"><span id="val_meat">1</span> meals</span></div>
+                                        <div class="flex justify-between text-sm mb-1"><label>Beef Meals (150 g)</label><span class="font-mono text-orange-200"><span id="val_meat">1</span> meals</span></div>
                                         <input type="range" min="0" max="3" value="1" id="in_meat">
                                     </div>
                                     <div>
@@ -320,7 +260,7 @@
                                         <input type="range" min="0" max="30" value="10" id="in_shower">
                                     </div>
                                     <div>
-                                        <div class="flex justify-between text-sm mb-1"><label>Laundry Cycles</label><span class="font-mono text-orange-200"><span id="val_laundry">0.5</span> avg/day</span></div>
+                                        <div class="flex justify-between text-sm mb-1"><label>Laundry Cycles (wash only)</label><span class="font-mono text-orange-200"><span id="val_laundry">0.5</span> avg/day</span></div>
                                         <input type="range" min="0" max="3" step="0.5" value="0.5" id="in_laundry">
                                     </div>
                                 </div>
@@ -328,10 +268,10 @@
                             <!-- Leisure -->
                             <div class="bg-slate-700/50 p-5 rounded-lg border border-slate-600">
                                 <h3 class="text-emerald-300 font-bold mb-4 flex items-center"><span class="text-xl mr-2">⛳</span> Leisure (Amortised Daily)</h3>
-                                <p class="text-xs text-slate-400 mb-4 italic">*Enter monthly frequency. We calculate the daily share.</p>
+                                <p class="text-xs text-slate-400 mb-4 italic">*Enter golf and matches per month; we calculate the daily share. Both already include travel, so leave those miles out of Car Travel.</p>
                                 <div class="space-y-5">
                                     <div>
-                                        <div class="flex justify-between text-sm mb-1"><label>Car Travel (Miles)</label><span class="font-mono text-emerald-200"><span id="val_car">15</span> miles</span></div>
+                                        <div class="flex justify-between text-sm mb-1"><label>Car Travel (Miles Per Day)</label><span class="font-mono text-emerald-200"><span id="val_car">15</span> miles</span></div>
                                         <input type="range" min="0" max="100" value="15" id="in_car">
                                     </div>
                                     <div>
@@ -375,84 +315,167 @@
             </div>
         </section>
 
+        <!-- Section 2: AI (The Baseline) -->
+        <section id="ai-section" class="mb-20 scroll-mt-20">
+            <div class="section-card p-8 border-l-4 border-slate-600">
+                <div class="flex flex-col md:flex-row gap-8">
+                    <div class="md:w-1/2">
+                        <h2 class="text-2xl font-bold text-gray-800 mb-4">The AI Baseline: Training vs. Leisure</h2>
+                        <p class="text-gray-600 mb-4 leading-relaxed">
+                            To understand AI's impact, we must look at the large, one-off event of <strong>Training</strong>, which can take months of continuous energy consumption. Its scale has changed quickly. Training GPT-3 in 2020 generated approximately <strong>552 tonnes of CO₂e</strong> (Patterson et al., 2021). Estimates for later models are <strong>5,184 t</strong> for GPT-4, <strong>8,930 t</strong> for Llama 3.1 405B and <strong>72,816 t</strong> for Grok 4 (Stanford HAI, 2026).
+                        </p>
+                        <p class="text-gray-600 mb-4 leading-relaxed">
+                            Most developers do not disclose training data, so these are external estimates. The best-documented recent case is Mistral Large 2: a peer-reviewed life-cycle analysis found <strong>20,400 tCO₂e</strong> for training plus 18 months of use (Mistral AI, 2025).
+                        </p>
+                        <p class="text-gray-600 mb-4 leading-relaxed">
+                            For comparison, maintaining a golf course emits about <strong>153 tCO₂e per year</strong> on average across four US courses (Bekken &amp; Soldat, 2022). A wider consultancy estimate for an average US course reaches 796.6 tCO₂e per year (CleanFi, 2021).
+                        </p>
+                        <p class="text-gray-600 mb-4 leading-relaxed">
+                            The 2018/19 Premier League season emitted an estimated <strong>80,651 tCO₂e</strong> through fan travel, club travel and accommodation, and stadium energy: about 212 t per match, or 2,120 t for a 10-match matchday (Murray, 2021). On these figures, training GPT-3 equalled about a quarter of one matchday; training Grok 4 equalled about 90% of a whole season. A broader boundary that adds construction and merchandise puts a single elite match at about 1,700 t (Parkinson &amp; Simms, 2025).
+                        </p>
+                    </div>
+                    <div class="md:w-1/2 flex flex-col justify-center">
+                        <div class="chart-container" style="height: 420px;">
+                            <canvas id="aiChart"></canvas>
+                        </div>
+                        <p class="text-center text-xs text-gray-400 mt-2">Figure 1: Comparative emissions (tCO₂e). Orange: AI models. Green: leisure. AI bars cover training only, except Mistral Large 2, which includes 18 months of use. Sources: Bekken &amp; Soldat (2022); Mistral AI (2025); Murray (2021); Patterson et al. (2021); Stanford HAI (2026).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Social Media -->
+        <section id="social-section" class="mb-20 scroll-mt-20">
+            <div class="section-card p-8 border-l-4 border-blue-400">
+                <div class="flex flex-col md:flex-row-reverse gap-8">
+                    <div class="md:w-1/2">
+                        <h2 class="text-2xl font-bold text-gray-800 mb-4">The Digital Aggregate</h2>
+                        <p class="text-gray-600 mb-4 leading-relaxed">
+                            Here we compare <strong>1 hour</strong> of continuous active use. An hour of AI queries now sits close to an hour of streaming, and the result depends heavily on the kind of query and on how each study draws its boundary.
+                        </p>
+                        <ul class="space-y-3 mb-4 text-gray-600">
+                            <li class="flex items-start">
+                                <span class="mr-2 text-blue-500 font-bold">•</span>
+                                <span><strong>AI Interaction (1 Hour):</strong> 30 queries total ~45 g CO₂e at the measured mean of 1.5 g per query. At the median of 0.15 g, typical of short chats, the total is ~4.5 g (OpenAI, 2026).</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="mr-2 text-blue-500 font-bold">•</span>
+                                <span><strong>TikTok (1 Hour):</strong> ~175 g CO₂e (2.92 g per minute) (Greenly, 2024). This is a modelled estimate that assigns almost all emissions to data centres. It is not like-for-like with the streaming figure and should be read as a high estimate.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="mr-2 text-blue-500 font-bold">•</span>
+                                <span><strong>Netflix (1 Hour):</strong> ~55 g CO₂e, the European average for video streaming (Carbon Trust, 2021). The IEA's global estimate is lower, at 36 g (IEA, 2020).</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="md:w-1/2 flex flex-col justify-center">
+                        <div class="chart-container">
+                            <canvas id="socialChart"></canvas>
+                        </div>
+                        <p class="text-center text-xs text-gray-400 mt-2">Figure 2: Approximate CO₂e impact of 1 hour activity (gCO₂e). Values sensitive to device, resolution, network, and electricity mix (IEA, 2020). TikTok: 2.92 gCO₂e/min (Greenly, 2024). Netflix: 55 gCO₂e/h (Carbon Trust, 2021). AI: 1.5 gCO₂e/query, the measured mean (OpenAI, 2026), at 30 queries/h.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- METHODOLOGY SECTION -->
         <section id="methodology-section" class="mb-20 scroll-mt-20">
             <div class="bg-white rounded-lg shadow-lg overflow-hidden border border-gray-200">
                 <div class="p-8 border-b border-gray-100 bg-gray-50">
                     <h2 class="text-2xl font-serif text-gray-800 mb-2">Methodology & Data Sources</h2>
                     <p class="text-gray-600 text-sm">
-                        This section explicitly lists the constants used in the calculator above and the scientific references validating them.
+                        This section lists every constant used in the calculator and the source behind it. Factors last reviewed: 30 December 2026.
                     </p>
                 </div>
                 
                 <div class="overflow-x-auto">
-                    <table class="w-full method-table">
+                    <table class="w-full method-table" style="min-width: 860px;">
                         <thead>
                             <tr>
-                                <th class="w-1/6">Activity</th>
-                                <th class="w-1/6">Carbon Factor</th>
-                                <th class="w-2/6">Carbon Justification</th>
-                                <th class="w-1/6">Water Factor</th>
-                                <th class="w-2/6">Water Justification</th>
+                                <th style="width: 12%;">Activity</th>
+                                <th style="width: 12%;">Carbon Factor</th>
+                                <th style="width: 32%;">Carbon Justification</th>
+                                <th style="width: 12%;">Water Factor</th>
+                                <th style="width: 32%;">Water Justification</th>
                             </tr>
                         </thead>
                         <tbody class="text-gray-700">
                             <!-- Digital -->
                             <tr>
-                                <td class="font-bold text-blue-600">AI Query (Avg)</td>
-                                <td class="font-mono text-xs">3g / query</td>
-                                <td>Conservative estimate (high end) of ~2–3 gCO₂e per query including training amortization (Ritchie, 2025; Tomlinson et al., 2024). Estimates vary 0.4–4.3g depending on model, length, and datacenter energy source.</td>
-                                <td class="font-mono text-xs">5ml / query</td>
-                                <td>Updated cooling water consumption estimate based on recent analyses by <em>Li et al. (2023)</em>. Original figures of ~500ml/20-50 queries have been refined to ~5ml per query as a likely average.</td>
+                                <td class="font-bold text-blue-600">AI Query (Mean)</td>
+                                <td class="font-mono text-xs">1.5g / query</td>
+                                <td>Mean across ChatGPT and Codex queries in July 2026, using US grid emissions (OpenAI, 2026; self-reported). The mean is used because the calculator multiplies by number of queries. Long agentic tasks raise it: the median query emits 0.15 g. A peer-reviewed life-cycle analysis found 1.14 g per 400-token response (Mistral AI, 2025). Google reports 0.24 Wh for a median Gemini prompt (Elsworth et al., 2025), close to OpenAI’s median of 0.33 Wh. Training is excluded; OpenAI estimates it at a further 2.43 Wh per query, on top of a mean of 2.9 Wh.</td>
+                                <td class="font-mono text-xs">12ml / query</td>
+                                <td>Mean of 0.97 ml evaporated at the data centre plus 11 ml at the power plants supplying it, including hydropower reservoirs (OpenAI, 2026). The median query uses about 0.9 ml in total. Other estimates are higher: 45 ml per response over the full life cycle (Mistral AI, 2025) and 10–50 ml per medium-length response (Li et al., 2025).</td>
                             </tr>
                             <tr>
                                 <td class="font-bold text-blue-600">Streaming (HD)</td>
-                                <td class="font-mono text-xs">56g / hour</td>
-                                <td>European average per Carbon Trust (2021) and Netflix/DIMPACT. IEA estimates ~36g/hr global average (2020 update). 56g is used as a conservative European reference.</td>
-                                <td class="font-mono text-xs">2 L / hour</td>
-                                <td>Conservative estimate of water footprint associated with electricity supporting streaming (cooling/evaporation in datacenters and networks). Literature reports ranges of ~2–12 L per hour; lower end (2 L/h) used to avoid overestimation (Obringer et al., 2021; Purdue University, 2021).</td>
+                                <td class="font-mono text-xs">55g / hour</td>
+                                <td>European average, including the viewing device (Carbon Trust, 2021). The IEA (2020) estimates 36 g as a global average. No newer study of equivalent scope was found; grids have become cleaner since, so 55 g is likely to be on the high side.</td>
+                                <td class="font-mono text-xs">0.7 L / hour</td>
+                                <td>Our calculation: about 0.19 kWh per hour of streaming (Carbon Trust, 2021) × 3.8 L/kWh, the electricity water intensity implied by OpenAI (2026). This puts streaming on the same basis as the AI query. Obringer et al. (2021) report a higher range of 2–12 L, using a method that scales energy directly with data volume.</td>
                             </tr>
                             <tr>
                                 <td class="font-bold text-blue-600">Video Call</td>
-                                <td class="font-mono text-xs">150g / hour</td>
-                                <td>Based on <em>Purdue University Study (2021)</em> analyzing symmetric upload/download data intensity compared to streaming.</td>
-                                <td class="font-mono text-xs">2 L / hour</td>
-                                <td>Conservative estimate based on studies quantifying water footprints per hour of videoconferencing. Ranges depend heavily on camera usage, resolution, and device; 2 L/h used as reported minimum (Obringer et al., 2021; Purdue University, 2021).</td>
+                                <td class="font-mono text-xs">55g / hour</td>
+                                <td>Streaming figure used as a proxy, because no full-scope measurement of video calls was found. Obringer et al. (2021) report 150–1,000 g, but their method also gives 440 g for an hour of streaming, eight times the Carbon Trust (2021) result. A small measured study found 10–22 g for data transfer alone, on the low-carbon French grid (Mortas, 2025).</td>
+                                <td class="font-mono text-xs">0.7 L / hour</td>
+                                <td>Same calculation as streaming.</td>
                             </tr>
-                            
+
                             <!-- Lifestyle -->
                             <tr>
                                 <td class="font-bold text-orange-600">Meal (Beef)</td>
-                                <td class="font-mono text-xs">9,000g / meal</td>
-                                <td>Based on <em>Poore & Nemecek (2018)</em>. Producing 1 kg of beef emits ~60 kgCO₂e global average. For a ~150g portion, this equals ~9,000g CO₂e.</td>
-                                <td class="font-mono text-xs">2,200 L / meal</td>
-                                <td>Based on <em>Water Footprint Network</em>. Includes "Virtual Water" (Green+Blue+Grey) required to raise feed/livestock.</td>
+                                <td class="font-mono text-xs">10,600g / meal</td>
+                                <td>Global mean of 70.4 kgCO₂e per kg × 150 g. The mean combines beef herds (99.5 kg; 56% of production) and dairy herds (33.3 kg; 44%) (Poore &amp; Nemecek, 2018; Ritchie, 2020). Other meats are much lower.</td>
+                                <td class="font-mono text-xs">2,310 L / meal</td>
+                                <td>Global average of 15,415 L per kg × 150 g (Mekonnen &amp; Hoekstra, 2012). About 94% is "green" water, meaning rainfall used by pasture and feed crops. Counting only "blue" water, drawn from rivers and aquifers, gives about 83 L per meal.</td>
                             </tr>
                             <tr>
                                 <td class="font-bold text-orange-600">Shower</td>
-                                <td class="font-mono text-xs">30g / min</td>
-                                <td>Assumption of ~10 kW electric shower: ~1 kWh every 6 mins (≈0.167 kWh/min). Converted to CO₂e using official UK grid factor (0.177 kgCO₂e/kWh; 2025 conversion). Result ≈ 0.0295 kg/min ≈ 30 g/min (Viessmann, 2022; DESNZ, 2025).</td>
-                                <td class="font-mono text-xs">9 L / min</td>
-                                <td>Approximate direct consumption of an efficient shower (typical range 5–8 L/min for electric/mains-fed; 9 L/min used as prudent reference). Equals ~90 L in 10 minutes (CCW, n.d.; Waterwise, 2007).</td>
+                                <td class="font-mono text-xs">24g / min</td>
+                                <td>10 kW electric shower (Viessmann, 2022): 0.167 kWh per minute × 0.144 kgCO₂e/kWh, the 2026 UK factor including grid losses (DESNZ, 2026). The factor for electricity generated fell 26% from 2025. A mixer shower heated by a gas boiler would emit more, roughly 65 g per minute at 9 L/min.</td>
+                                <td class="font-mono text-xs">5 L / min</td>
+                                <td>A 10 kW heater can warm about 5 L per minute by 30°C, which matches the low end of the 5–8 L/min range for electric showers (CCW, n.d.; Waterwise, 2007). A mixer shower typically uses more.</td>
                             </tr>
-                            
+                            <tr>
+                                <td class="font-bold text-orange-600">Laundry (Wash Only)</td>
+                                <td class="font-mono text-xs">72g / cycle</td>
+                                <td>About 0.5 kWh per cycle × 0.144 kgCO₂e/kWh (DESNZ, 2026). Measured use was 0.34 kWh at 40°C and 0.76 kWh at 60°C (Tomšič et al., 2023). Excludes detergent and drying; a tumble dryer using 2–4.5 kWh would add roughly 290–650 g.</td>
+                                <td class="font-mono text-xs">50 L / cycle</td>
+                                <td>Mid-point of the typical 40–60 L range for domestic machines (Speed Queen, 2026).</td>
+                            </tr>
+
                             <!-- Leisure -->
                             <tr>
                                 <td class="font-bold text-emerald-600">Car Travel</td>
-                                <td class="font-mono text-xs">404g / mile</td>
-                                <td>Based on <em>EPA (2023)</em> average for a typical passenger gasoline vehicle.</td>
-                                <td class="font-mono text-xs">5 L / day</td>
-                                <td>Indirect usage for fuel processing and manufacturing amortised daily (Source: <em>Argonne National Lab</em>).</td>
+                                <td class="font-mono text-xs">267g / mile</td>
+                                <td>UK average car, fuel unknown: 0.26699 kgCO₂e per mile (DESNZ, 2026). Exhaust emissions only; fuel production and vehicle manufacture are excluded. The US average is higher, at about 400 g.</td>
+                                <td class="font-mono text-xs">0.4 L / mile</td>
+                                <td>Water consumed in producing petrol: 0.07–0.14 US gallons per mile, mid-point used (King &amp; Webber, 2008).</td>
                             </tr>
                             <tr>
                                 <td class="font-bold text-emerald-600">Golf (1 Round)</td>
-                                <td class="font-mono text-xs">9,000g / round</td>
-                                <td>Derived from <em>Turtureanu et al.</em> analyzing maintenance equipment, fertiliser production, and player transport share.</td>
-                                <td class="font-mono text-xs">7,800 L / round</td>
-                                <td>Based on <em>USGA</em> data. Average course uses 300k-1M gallons/day. Figure represents per-player share assuming 150 players/day.</td>
+                                <td class="font-mono text-xs">9,300g / round</td>
+                                <td>Our calculation: about 4.0 kg for course maintenance plus 5.3 kg for travel. Maintenance is 153 t per course per year (Bekken &amp; Soldat, 2022) ÷ 38,500 rounds per course, from 545 million US rounds (NGF, 2025) and about 14,145 facilities (GCSAA, 2022). Travel assumes a 20-mile return drive at the car factor above.</td>
+                                <td class="font-mono text-xs">3,700 L / round</td>
+                                <td>US courses applied 1.63 million acre-feet of water in 2024 (GCSAA, 2025) ÷ 545 million rounds (NGF, 2025) = 3,689 L. US average; UK courses will generally need less irrigation.</td>
+                            </tr>
+                            <tr>
+                                <td class="font-bold text-emerald-600">Stadium Match</td>
+                                <td class="font-mono text-xs">6,000g / match</td>
+                                <td>Average travel emissions of 6.0 kg per spectator at a professional match in Austria (Herold et al., 2024). Murray (2021) implies a similar 5.6 kg for the Premier League, at about 38,000 spectators per match. The broader boundary in Parkinson &amp; Simms (2025) would give about 45 kg.</td>
+                                <td class="font-mono text-xs">100 L / match</td>
+                                <td>Indicative assumption. No published per-spectator figure was found.</td>
                             </tr>
                         </tbody>
                     </table>
+                </div>
+                <div class="p-8 border-t border-gray-100 bg-gray-50 text-sm text-gray-600 space-y-3">
+                    <h3 class="text-lg font-bold text-gray-800">Reading the comparison</h3>
+                    <p><strong>Boundaries differ between rows.</strong> Beef covers farm to retail. Shower, laundry and car cover energy in use. AI covers running the servers, but not building them or training the model. The results are best read as orders of magnitude.</p>
+                    <p><strong>Water types differ too.</strong> The beef figure is mostly rainfall, whereas the shower and laundry figures are tap water and the AI figure is water evaporated at data centres and power plants. A litre in one row does not carry the same ecological weight as a litre in another.</p>
+                    <p><strong>AI figures are the least settled.</strong> They come mainly from the companies themselves, vary about tenfold with the type of query, and change within months.</p>
                 </div>
             </div>
         </section>
@@ -462,30 +485,37 @@
             <h2 class="text-2xl font-serif text-gray-800 mb-6">Bibliography</h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-gray-600">
                 <ul class="space-y-4">
+                    <li><strong>Bekken, M. A. H., &amp; Soldat, D. J. (2022).</strong> Estimated energy use and greenhouse gas emissions associated with golf course turfgrass maintenance in the Northern USA. <em>International Turfgrass Society Research Journal, 14</em>(1), 58–75. <a href="https://doi.org/10.1002/its2.61" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">doi.org/10.1002/its2.61</a></li>
+                    <li><strong>Carbon Trust. (2021).</strong> <em>Carbon impact of video streaming.</em> White paper. <a href="https://www.carbontrust.com/our-work-and-impact/guides-reports-and-tools/carbon-impact-of-video-streaming" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">carbontrust.com</a></li>
+                    <li><strong>CleanFi. (2021).</strong> <em>Carbon footprint of an average U.S. golf course.</em> Report.</li>
                     <li><strong>Consumer Council for Water (CCW). (n.d.).</strong> <em>How much water do you use?</em></li>
-                    <li><strong>Department for Energy Security and Net Zero (DESNZ). (2025).</strong> <em>Greenhouse gas reporting: conversion factors 2025</em>.</li>
-                    <li><strong>Obringer, R., Rachunok, B., Maia-Silva, D., Arbabzadeh, M., Nateghi, R., & Madani, K. (2021).</strong> The overlooked environmental footprint of increasing Internet use. <em>Resources, Conservation and Recycling, 167</em>, 105389.</li>
-                    <li><strong>Purdue University. (2021, January 14).</strong> <em>Turn off that camera during virtual meetings, environmental study says.</em></li>
-                    <li><strong>Waterwise. (2007).</strong> <em>Evidence base for large-scale water efficiency in homes.</em></li>
-                    <li><strong>Viessmann. (2022, May 31).</strong> <em>Which appliances use the most electricity at home?</em></li>
-                    <li><strong>Carbon Trust. (2021).</strong> <em>Carbon impact of video streaming.</em> White paper.</li>
-                    <li><strong>FIFA. (2022).</strong> <em>FIFA World Cup Qatar 2022: Greenhouse gas accounting report.</em></li>
-                    <li><strong>International Energy Agency. (2020).</strong> <em>The carbon footprint of streaming video: Fact-checking the headlines.</em> IEA.</li>
-                    <li><strong>Li, P., Yang, J., Islam, M. A., & Ren, S. (2023).</strong> <em>Making AI Less "Thirsty": Uncovering and Addressing the Secret Water Footprint of AI Models.</em> arXiv preprint arXiv:2304.03271.</li>
+                    <li><strong>Department for Energy Security and Net Zero (DESNZ). (2026).</strong> <em>Greenhouse gas reporting: conversion factors 2026.</em> <a href="https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">gov.uk</a></li>
+                    <li><strong>Elsworth, C., Huang, K., Patterson, D., et al. (2025).</strong> <em>Measuring the environmental impact of delivering AI at Google scale.</em> arXiv preprint. <a href="https://arxiv.org/abs/2508.15734" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">arxiv.org/abs/2508.15734</a></li>
+                    <li><strong>Golf Course Superintendents Association of America (GCSAA). (2022).</strong> <em>Water use and management practices on U.S. golf courses</em> (Golf Course Environmental Profile, Phase III, Vol. I). <a href="https://www.gcsaa.org/docs/default-source/environment/22_waterreport_web.pdf" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">gcsaa.org</a></li>
+                    <li><strong>Golf Course Superintendents Association of America (GCSAA). (2025).</strong> <em>Golf courses reduce water usage by 31 percent according to national survey</em> (Golf Course Environmental Profile, Phase IV). <a href="https://gcsaa.org/who-we-are/media/news-release/2025-news-releases/2025/12/30/golf-courses-reduce-water-usage-by-31-percent-according-to-national-survey" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">gcsaa.org</a></li>
+                    <li><strong>Greenly. (2024).</strong> <em>The hidden environmental cost of social media.</em> <a href="https://greenly.earth/en-gb/leaf-media/data-stories/the-hidden-environmental-cost-of-social-media" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">greenly.earth</a></li>
+                    <li><strong>Herold, D. M., Breitbarth, T., Hergesell, A., &amp; Schulenkorf, N. (2024).</strong> Sport events and the environment: Assessing the carbon footprint of spectators’ modal choices at professional football games in Austria. <em>Journal of Cleaner Production, 452</em>, 142259. <a href="https://doi.org/10.1016/j.jclepro.2024.142259" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">doi.org/10.1016/j.jclepro.2024.142259</a></li>
+                    <li><strong>International Energy Agency (IEA). (2020).</strong> <em>The carbon footprint of streaming video: Fact-checking the headlines.</em></li>
+                    <li><strong>King, C. W., &amp; Webber, M. E. (2008).</strong> The water intensity of the plugged-in automotive economy. <em>Environmental Science &amp; Technology, 42</em>(12), 4305–4311. <a href="https://doi.org/10.1021/es0716195" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">doi.org/10.1021/es0716195</a></li>
+                    <li><strong>Li, P., Yang, J., Islam, M. A., &amp; Ren, S. (2025).</strong> Making AI less “thirsty”. <em>Communications of the ACM, 68</em>(7), 54–61. <a href="https://doi.org/10.1145/3724499" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">doi.org/10.1145/3724499</a></li>
+                    <li><strong>Mekonnen, M. M., &amp; Hoekstra, A. Y. (2012).</strong> A global assessment of the water footprint of farm animal products. <em>Ecosystems, 15</em>(3), 401–415. <a href="https://doi.org/10.1007/s10021-011-9517-8" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">doi.org/10.1007/s10021-011-9517-8</a></li>
+                    <li><strong>Mistral AI. (2025, July 22).</strong> <em>Our contribution to a global environmental standard for AI.</em> <a href="https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai/" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">mistral.ai</a></li>
                 </ul>
                 <ul class="space-y-4">
-                    <li><strong>Carbon Brief. (2020).</strong> <em>Factcheck: What is the carbon footprint of streaming video on Netflix?</em> Carbon Brief.</li>
-                    <li><strong>The Guardian. (2021, October 29).</strong> <em>Streaming’s dirty secret: How viewing Netflix creates vast quantities of CO₂.</em> The Guardian.</li>
-                    <li><strong>Compare the Market. (n.d.).</strong> <em>Social carbon footprint calculator.</em> comparethemarket.com.au.</li>
-                    <li><strong>The Independent. (2024, October 29).</strong> <em>Every email, TikTok and text we send is killing the planet.</em> The Independent.</li>
-                    <li><strong>Ritchie, H. (2025).</strong> <em>What’s the carbon footprint of using ChatGPT?</em> Substack / Our World in Data.</li>
-                    <li><strong>Tomlinson, B., et al. (2024).</strong> The carbon emissions of writing and illustrating are lower for AI than for humans. <em>Scientific Reports, 14</em>, 3732.</li>
-                    <li><strong>CleanFi. (2021).</strong> <em>Carbon footprint of an average U.S. golf course.</em> Report.</li>
+                    <li><strong>Mortas, F. (2025).</strong> <em>Assessing the carbon footprint of virtual meetings: A quantitative analysis of camera usage.</em> arXiv preprint. <a href="https://arxiv.org/abs/2601.06045" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">arxiv.org/abs/2601.06045</a></li>
                     <li><strong>Murray, A. (2021).</strong> <em>An estimation of emissions from the English Premier League.</em> University of Strathclyde (thesis).</li>
-                    <li><strong>Patterson, D., et al. (2021).</strong> <em>Carbon emissions and large neural network training.</em> arXiv preprint arXiv:2104.10350.</li>
-                    <li><strong>Poore, J., & Nemecek, T. (2018).</strong> <em>Reducing food’s environmental impacts through producers and consumers.</em> Science, 360(6392).</li>
-                    <li><strong>USGA. (n.d.).</strong> <em>Water Resource Management.</em> United States Golf Association.</li>
-                    <li><strong>Water Footprint Network.</strong> <em>Product Water Footprints: Beef.</em></li>
+                    <li><strong>National Golf Foundation (NGF). (2025).</strong> <em>The Graffis report 2025</em>, as reported in <em>Golfdom</em>. <a href="https://www.golfdom.com/ngfs-2025-graffis-report-shows-golfs-continued-growth/" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">golfdom.com</a></li>
+                    <li><strong>Obringer, R., Rachunok, B., Maia-Silva, D., Arbabzadeh, M., Nateghi, R., &amp; Madani, K. (2021).</strong> The overlooked environmental footprint of increasing Internet use. <em>Resources, Conservation and Recycling, 167</em>, 105389. <a href="https://doi.org/10.1016/j.resconrec.2020.105389" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">doi.org/10.1016/j.resconrec.2020.105389</a></li>
+                    <li><strong>OpenAI. (2026, December 9).</strong> <em>Inference water and energy use</em> (S. Chun, R. Donnelly, A. Mohammad, &amp; R. Gaubert). Technical report. <a href="https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">openai.com</a></li>
+                    <li><strong>Parkinson, S., &amp; Simms, A. (2025).</strong> <em>Dirty tackle: The growing carbon footprint of football.</em> Scientists for Global Responsibility and New Weather Institute. <a href="https://www.sgr.org.uk/resources/how-big-carbon-footprint-football" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">sgr.org.uk</a></li>
+                    <li><strong>Patterson, D., et al. (2021).</strong> <em>Carbon emissions and large neural network training.</em> arXiv preprint. <a href="https://arxiv.org/abs/2104.10350" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">arxiv.org/abs/2104.10350</a></li>
+                    <li><strong>Poore, J., &amp; Nemecek, T. (2018).</strong> Reducing food’s environmental impacts through producers and consumers. <em>Science, 360</em>(6392), 987–992. <a href="https://doi.org/10.1126/science.aaq0216" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">doi.org/10.1126/science.aaq0216</a></li>
+                    <li><strong>Ritchie, H. (2020).</strong> <em>Less meat is nearly always better than sustainable meat, to reduce your carbon footprint.</em> Our World in Data. <a href="https://ourworldindata.org/less-meat-or-sustainable-meat" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">ourworldindata.org/less-meat-or-sustainable-meat</a></li>
+                    <li><strong>Speed Queen. (2026).</strong> <em>Washing machine water &amp; energy consumption.</em> <a href="https://laveries-speed-queen.fr/en/blog/washing-machine-energy-consumption/" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">laveries-speed-queen.fr</a></li>
+                    <li><strong>Stanford Institute for Human-Centered AI (Stanford HAI). (2026).</strong> <em>Artificial Intelligence Index report 2026.</em> <a href="https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">hai.stanford.edu</a></li>
+                    <li><strong>Tomšič, B., Ofentavšek, L., &amp; Fink, R. (2023).</strong> Toward sustainable household laundry. Washing quality vs. environmental impacts. <em>International Journal of Environmental Health Research, 34</em>(2), 1011–1022. <a href="https://doi.org/10.1080/09603123.2023.2194615" target="_blank" rel="noopener" class="text-emerald-700 underline break-words">doi.org/10.1080/09603123.2023.2194615</a></li>
+                    <li><strong>Viessmann. (2022, May 31).</strong> <em>Which appliances use the most electricity at home?</em></li>
+                    <li><strong>Waterwise. (2007).</strong> <em>Evidence base for large-scale water efficiency in homes.</em></li>
                 </ul>
             </div>
         </section>
@@ -597,30 +627,32 @@
 
         // --- Constants (Factors) ---
         
+        // Reviewed 30 December 2026. Sources and workings are in the Methodology table.
+
         // CARBON FACTORS (g CO2e)
         const C_FACTORS = {
-            ai: 3,
-            stream: 56,        
-            call: 150,         
-            meat: 9000,        // Updated: Poore & Nemecek (2018) ~60 kgCO2e/kg × 0.15kg = 9000g
-            shower: 30,       
-            laundry: 600,      
-            car: 404,          
-            golf: 9000,        
-            stadium: 15000     
+            ai: 1.5,           // per query, mean: OpenAI (2026)
+            stream: 55,        // per hour: Carbon Trust (2021)
+            call: 55,          // per hour: streaming used as proxy
+            meat: 10600,       // per 150 g beef: 70.4 kg/kg, Poore & Nemecek (2018)
+            shower: 24,        // per min: 10 kW x 0.144 kg/kWh, DESNZ (2026)
+            laundry: 72,       // per wash: 0.5 kWh x 0.144 kg/kWh, DESNZ (2026)
+            car: 267,          // per mile: UK average car, DESNZ (2026)
+            golf: 9300,        // per round: maintenance share + 20-mile return drive
+            stadium: 6000      // per match: spectator travel, Herold et al. (2024)
         };
 
         // WATER FACTORS (Litres - Direct + Indirect/Virtual)
         const W_FACTORS = {
-            ai: 0.005,         // Updated: ~5ml per query
-            stream: 2,
-            call: 2,        
-            meat: 2200,        
-            shower: 9,        
-            laundry: 50,       
-            car: 5,            
-            golf: 7800,        
-            stadium: 100       
+            ai: 0.012,         // per query: 0.97 ml on site + 11 ml electricity, OpenAI (2026)
+            stream: 0.7,       // per hour: 0.19 kWh x 3.8 L/kWh
+            call: 0.7,         // per hour: as streaming
+            meat: 2310,        // per 150 g beef: Mekonnen & Hoekstra (2012)
+            shower: 5,         // per min: flow a 10 kW electric shower can heat
+            laundry: 50,       // per wash
+            car: 0.4,          // per MILE: King & Webber (2008)
+            golf: 3700,        // per round: GCSAA (2025) / NGF (2025)
+            stadium: 100       // per match: indicative assumption
         };
 
         // --- Chart Initialization (Static Charts) ---
@@ -630,22 +662,32 @@
         new Chart(ctxAI, {
             type: 'bar',
             data: {
-                labels: ['1 Golf Course (6 Mth Maint)', 'Training GPT-3 (Once)', 'Typical PL Matchday (10 matches)'],
+                labels: [
+                    ['Golf course, 1 year', '153'],
+                    ['GPT-3 (2020)', '552'],
+                    ['PL matchday', '2,120'],
+                    ['GPT-4 (2023)', '5,184'],
+                    ['Llama 3.1 405B (2024)', '8,930'],
+                    ['Mistral Large 2 (2025)', '20,400'],
+                    ['Grok 4 (2025)', '72,816'],
+                    ['PL season', '80,651']
+                ],
                 datasets: [{
                     label: 'Emissions (tCO₂e)',
-                    data: [398, 552, 2120],
-                    backgroundColor: ['#48BB78', '#E07A5F', '#2F855A'],
+                    data: [153, 552, 2120, 5184, 8930, 20400, 72816, 80651],
+                    backgroundColor: ['#2F855A', '#E07A5F', '#2F855A', '#E07A5F', '#E07A5F', '#E07A5F', '#E07A5F', '#2F855A'],
                     borderWidth: 0,
                     borderRadius: 4
                 }]
             },
             options: {
+                indexAxis: 'y',
                 responsive: true,
                 maintainAspectRatio: false,
                 plugins: { legend: { display: false } },
                 scales: {
-                    y: { beginAtZero: true, grid: { color: '#EDF2F7' } },
-                    x: { grid: { display: false } }
+                    x: { beginAtZero: true, grid: { color: '#EDF2F7' }, ticks: { maxTicksLimit: 5 } },
+                    y: { grid: { display: false }, ticks: { autoSkip: false, font: { size: 11 } } }
                 }
             }
         });
@@ -657,7 +699,7 @@
             data: {
                 labels: ['TikTok (1hr)', 'Netflix (1hr)', '1 Hour AI (30 Queries)'],
                 datasets: [{
-                    data: [158, 56, 90],
+                    data: [175, 55, 45],
                     backgroundColor: ['#3B82F6', '#EF4444', '#F59E0B'],
                     borderWidth: 0
                 }]
@@ -873,12 +915,17 @@
             } else if (topItem.label === 'AI Usage') {
                 commentary = "Surprisingly, your high volume of <strong>AI Usage</strong> is your primary driver today. This is rare!";
             } else {
-                const ratio = (topItem.val / (aiItem.val || 1)).toFixed(1);
+                const ratio = formatTooltipValue(topItem.val / aiItem.val);
                 
-                if (isCarbon) {
-                    commentary = `Your <strong>${topItem.label}</strong> habits generate approximately <strong>${ratio}x</strong> more carbon than your AI usage today.`;
+                if (aiItem.val === 0) {
+                    commentary = `Your <strong>${topItem.label}</strong> habits are your largest impact today. Add some AI queries to compare.`;
+                } else if (isCarbon) {
+                    commentary = `Your <strong>${topItem.label}</strong> habits generate approximately <strong>${ratio}x</strong> as much carbon as your AI usage today.`;
                 } else {
-                    commentary = `<strong>Water Context:</strong> Your <strong>${topItem.label}</strong> footprint is <strong>${ratio}x</strong> larger than your AI cooling water usage. <br>Digital water use is often negligible compared to "Virtual Water" in food and leisure.`;
+                    commentary = `<strong>Water Context:</strong> Your <strong>${topItem.label}</strong> footprint is approximately <strong>${ratio}x</strong> your AI water usage, counting data centres and power plants.`;
+                    if (topItem.label === 'Meal (Beef)') {
+                        commentary += ` <br>Most of the water behind beef is rainfall on pasture and feed crops, so it is not directly equivalent to tap or cooling water.`;
+                    }
                 }
             }
             analysisDisplay.innerHTML = commentary;
